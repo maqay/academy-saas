@@ -1,0 +1,4 @@
+com/academy/courses/entity/Course.class
+com/academy/courses/consumers/PaymentConsumer.class
+com/academy/courses/entity/Enrollment.class
+com/academy/courses/api/CoursesResource.class

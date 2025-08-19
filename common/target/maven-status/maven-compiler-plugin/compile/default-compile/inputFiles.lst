@@ -1,0 +1,10 @@
+/Users/michael/proyectos/academy-saas/common/src/main/java/com/academy/common/dto/OrderCreatedEvent.java
+/Users/michael/proyectos/academy-saas/common/src/main/java/com/academy/common/dto/CreateCourseRequest.java
+/Users/michael/proyectos/academy-saas/common/src/main/java/com/academy/common/security/Passwords.java
+/Users/michael/proyectos/academy-saas/common/src/main/java/com/academy/common/events/PaymentProcessedEvent.java
+/Users/michael/proyectos/academy-saas/common/src/main/java/com/academy/common/dto/OrderView.java
+/Users/michael/proyectos/academy-saas/common/src/main/java/com/academy/common/dto/AuthResponse.java
+/Users/michael/proyectos/academy-saas/common/src/main/java/com/academy/common/dto/CreateOrderRequest.java
+/Users/michael/proyectos/academy-saas/common/src/main/java/com/academy/common/dto/RegisterRequest.java
+/Users/michael/proyectos/academy-saas/common/src/main/java/com/academy/common/dto/CourseView.java
+/Users/michael/proyectos/academy-saas/common/src/main/java/com/academy/common/dto/LoginRequest.java

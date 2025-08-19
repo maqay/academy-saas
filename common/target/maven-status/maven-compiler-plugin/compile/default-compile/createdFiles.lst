@@ -1,0 +1,10 @@
+com/academy/common/events/PaymentProcessedEvent.class
+com/academy/common/dto/RegisterRequest.class
+com/academy/common/dto/OrderView.class
+com/academy/common/security/Passwords.class
+com/academy/common/dto/AuthResponse.class
+com/academy/common/dto/CreateCourseRequest.class
+com/academy/common/dto/LoginRequest.class
+com/academy/common/dto/CreateOrderRequest.class
+com/academy/common/events/OrderCreatedEvent.class
+com/academy/common/dto/CourseView.class
